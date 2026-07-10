@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>El Laboratorio de la Unidad 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <section id="screen-intro" class="screen-block">
+    <h1>🔬 El Laboratorio de la Unidad 2</h1>
+    <p>Vas a aprender filosofía de la ciencia jugando, no memorizando. En cada estación hacés algo
+       distinto: cazás cisnes, defendés un núcleo, rompés una regla imposible... y de a poco vas a
+       entender cómo piensan Popper, Kuhn, Lakatos y Feyerabend, y cómo decide en realidad la
+       comunidad científica.</p>
+    <p>El camino empieza fácil y se pone más difícil en cada estación. No hace falta saber nada de
+       antemano.</p>
+    <button class="btn" id="btn-go-map">Empezar</button>
+  </section>
+
+  <section id="screen-map" class="screen-block hidden">
+    <h1>Tu camino</h1>
+    <div id="map-list"></div>
+  </section>
+
+  <section id="screen-station" class="screen-block hidden">
+    <div class="station-header">
+      <button id="btn-back-map">← Mapa</button>
+      <b id="station-title"></b>
+      <span style="width:44px"></span>
+    </div>
+    <div id="station-body"></div>
+  </section>
+
+</div>
+
+<button id="journal-btn">📓 Bitácora</button>
+<div id="journal-modal" class="hidden">
+  <div class="sheet">
+    <div class="station-header"><h2 style="margin:0;">Bitácora</h2><button id="btn-close-journal">Cerrar ✕</button></div>
+    <div id="journal-list"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
